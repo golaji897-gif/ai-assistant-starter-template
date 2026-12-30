@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--
+        Starter manifest overlay for the 'upisafe' product flavor.
+        100% isolated: ZERO AccessibilityService, ZERO DeviceAdminReceiver, ZERO VpnService.
+    -->
+</manifest>
